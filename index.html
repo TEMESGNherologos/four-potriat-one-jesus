@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Four Portraits, One Jesus - The Scholar's Workbench</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600;700&family=Noto+Sans+Ethiopic:wght@100..900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --brand-green: #1a434d;
+      --brand-gold: #c5a059;
+      --brand-white: #fdfbf7;
+      --brand-accent-green: #2d5a64;
+    }
+    body {
+      font-family: 'Inter', 'Noto Sans Ethiopic', sans-serif;
+      background-color: var(--brand-white);
+      color: #334155;
+      transition: background-color 0.3s ease;
+    }
+    .dark-mode {
+      --brand-white: #0f172a;
+      background-color: var(--brand-white);
+      color: #f1f5f9;
+    }
+    .serif-title {
+      font-family: 'Libre+Baskerville', serif;
+    }
+    .book-green {
+      background-color: var(--brand-green);
+    }
+    .book-green-text {
+      color: var(--brand-green);
+    }
+    .accent-gold {
+      color: var(--brand-gold);
+    }
+    .accent-gold-bg {
+      background-color: var(--brand-gold);
+    }
+    .gold-border {
+      border-color: var(--brand-gold);
+    }
+    .feature-card {
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .feature-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 40px -15px rgba(26, 67, 77, 0.2);
+    }
+    .glass {
+      background: rgba(255, 255, 255, 0.8);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+    .progress-pulse {
+      animation: pulse 2s infinite;
+    }
+    @keyframes pulse {
+      0% { opacity: 0.6; }
+      50% { opacity: 1; }
+      100% { opacity: 0.6; }
+    }
+    ::-webkit-scrollbar {
+      width: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: var(--brand-gold);
+      border-radius: 10px;
+    }
+  </style>
+<script type="importmap">
+{
+  "imports": {
+    "lucide-react": "https://esm.sh/lucide-react@^0.474.0",
+    "react/": "https://esm.sh/react@^19.0.0/",
+    "react": "https://esm.sh/react@^19.0.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.0.0/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.41.0"
+  }
+}
+</script>
+</head>
+<body class="selection:bg-[#c5a059]/30">
+  <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
